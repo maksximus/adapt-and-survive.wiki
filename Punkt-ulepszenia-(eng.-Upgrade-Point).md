@@ -1,0 +1,1 @@
+**Punkt ulepszenia (eng. Upgrade Point)** - punkt ulepszenia umożliwia rozwinięcie konkretnej cechy do wyższego poziomu, co spowoduje że ta cecha będzie bardziej efektywna lub wyspecjalizuje się w pewną stronę.
