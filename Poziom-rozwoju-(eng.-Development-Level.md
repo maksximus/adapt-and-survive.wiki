@@ -1,0 +1,1 @@
+Poziom rozwoju (eng. Development level)
