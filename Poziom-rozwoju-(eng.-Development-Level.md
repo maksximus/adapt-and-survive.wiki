@@ -1,1 +1,1 @@
-Poziom rozwoju (eng. Development level)
+**Poziom rozwoju (eng. Development level)** - zdobywając kolejny poziom rozwoju, gracz dostaje [punkt ulepszenia](https://github.com/maksximus/adapt-and-survive/wiki/Punkt-ulepszenia-(eng.-Upgrade-Point)). PU może zostać wykorzystany do ulepszenia konkretnej cechy.
